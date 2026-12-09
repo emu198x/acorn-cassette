@@ -9,7 +9,7 @@
 //! a 6850 ACIA / 8255 PPI / ULA shift register stays in the machine.
 //!
 //! ```
-//! # use common_acorn_cassette::uef::{parse, TapePulse};
+//! # use emu198x_common_acorn_cassette::uef::{parse, TapePulse};
 //! // A minimal UEF: magic, version, then a 4-cycle carrier tone.
 //! let mut image = b"UEF File!\0\x0a\x00".to_vec();
 //! image.extend_from_slice(&[0x10, 0x01, 0x02, 0x00, 0x00, 0x00, 0x04, 0x00]);

@@ -1,9 +1,11 @@
 [package]
-name = "common-acorn-cassette"
+name = "emu198x-common-acorn-cassette"
 description = "Shared Kansas-City cassette waveform and demodulator for Acorn machines (BBC Micro, Electron)"
 edition.workspace = true
-version.workspace = true
-publish = false
+# Published, and versioned on its own, since 2026-12-09, when its family
+# moved to its own repository
+# (decisions/workspace-shape.md, § Amendment 2026-11-02).
+version = "0.53.3"
 license.workspace = true
 repository.workspace = true
 
@@ -17,7 +19,7 @@ flate2 = { workspace = true }
 
 [features]
 # UEF reading and writing: turns a UEF image into the `TapePulse` stream and
-# back (`common_acorn_cassette::uef`), over `format198x-acorn-uef`.
+# back (`emu198x_common_acorn_cassette::uef`), over `format198x-acorn-uef`.
 uef = ["dep:format198x-acorn-uef"]
 
 [[test]]

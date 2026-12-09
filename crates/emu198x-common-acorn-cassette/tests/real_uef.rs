@@ -7,11 +7,11 @@
 
 use std::path::PathBuf;
 
-use common_acorn_cassette::{CassetteEvent, CassetteReceiver};
+use emu198x_common_acorn_cassette::{CassetteEvent, CassetteReceiver};
 
 /// The vendored tape, four directories up: `emulators/` is a sibling of the
 /// whole Emu198x org container at the 198x umbrella level, so the walk is
-/// crate -> crates -> emu198x -> Emu198x -> 198x. `machine-acorn-bbc-micro`
+/// crate -> crates -> emu198x -> Emu198x -> 198x. `emu198x-machine-acorn-bbc-micro`
 /// reads the same file, and got this wrong by two levels until 2026-08-14 —
 /// which is why the count is spelled out here.
 fn default_uef() -> PathBuf {
@@ -30,7 +30,7 @@ fn demodulates_a_real_uef() {
         )
     });
 
-    let tape = common_acorn_cassette::uef::parse(&bytes).expect("parse the UEF");
+    let tape = emu198x_common_acorn_cassette::uef::parse(&bytes).expect("parse the UEF");
     eprintln!(
         "parsed {} pulse spans; skipped chunk ids: {:04X?}",
         tape.pulses.len(),
