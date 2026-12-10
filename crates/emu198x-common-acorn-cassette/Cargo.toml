@@ -1,6 +1,6 @@
 [package]
 name = "emu198x-common-acorn-cassette"
-description = "Shared Kansas-City cassette waveform and demodulator for Acorn machines (BBC Micro, Electron)"
+description = "Shared Kansas-City cassette waveform and demodulator for Acorn machines (BBC Micro, Electron, Atom)"
 edition.workspace = true
 # Published, and versioned on its own, since 2026-12-09, when its family
 # moved to its own repository
