@@ -46,9 +46,9 @@ dependencies = [
 
 [[package]]
 name = "format198x-acorn-uef"
-version = "0.1.0"
+version = "0.1.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f11af37df0f6dd9636f4f3241e68d0050b19518bc6d0fa09a372e1cb0bf16ddc"
+checksum = "99f55e88d995191068b098f93b38c0cfbe4a0bb825f01294b2af8200c95f5e86"
 dependencies = [
  "format198x-deflate",
 ]
